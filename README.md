@@ -1,0 +1,1 @@
+    make pdf FILE=latex-zugferd/DEMO-rechnung-zugferd.tex
